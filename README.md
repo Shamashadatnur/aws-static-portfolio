@@ -13,4 +13,4 @@ A modern, responsive personal portfolio website hosted on **Amazon Web Services 
 * **Security & Access Control:** JSON Bucket Policies & Block Public Access Configuration
 * **Cost Management:** AWS Budgets (Zero-Spend Alert)
 * **Frontend:** HTML5, CSS3, JavaScript
-*
+
